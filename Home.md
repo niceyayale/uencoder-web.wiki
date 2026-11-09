@@ -14,6 +14,12 @@ Universal encoder toolbox - browser-based encoding, hashing, crypto and formatti
 - All processing happens locally in the browser
 - Works offline once the page is loaded
 
+## Guides & References
+
+- **[UEncoder - Encoding & Hashing Toolbox FAQ](FAQ)** — This FAQ answers common questions about UEncoder, a browser-based encoding and hashing toolbox. All tools run 
+- **[UEncoder - Encoding & Hashing Toolbox — Glossary](Glossary)** — This glossary defines common terms used within the [Universal encoder toolbox](https://uencoder.example.com), 
+- **[UEncoder - Encoding & Hashing Toolbox — Tools & Use Cases](Tools)** — This page outlines every core utility included in the UEncoder toolset, with clear use cases and actionable gu
+
 ## Technical Articles
 
 ### [Base64, URL Encoding and Hashing: A Developer Quick Reference](https://github.com/niceyayale/uencoder-web/wiki/base64-url-encoding-and-hashing-a-developer-quick-reference)

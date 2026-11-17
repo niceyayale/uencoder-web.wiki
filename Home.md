@@ -16,7 +16,9 @@ Universal encoder toolbox - browser-based encoding, hashing, crypto and formatti
 
 ## Guides & References
 
-*Coming soon.*
+- **[UEncoder - Encoding & Hashing Toolbox FAQ](FAQ)** — This FAQ answers common questions about UEncoder, a browser-based encoding and hashing toolbox. All tools run 
+- **[UEncoder - Encoding & Hashing Toolbox — Glossary](Glossary)** — This glossary defines common terms used within the [Universal encoder toolbox](https://uencoder.example.com), 
+- **[UEncoder - Encoding & Hashing Toolbox — Tools & Use Cases](Tools)** — This page outlines every core utility included in the UEncoder toolset, with clear use cases and actionable gu
 
 ## Technical Articles
 

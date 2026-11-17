@@ -16,11 +16,17 @@ Universal encoder toolbox - browser-based encoding, hashing, crypto and formatti
 
 ## Guides & References
 
-- **[UEncoder - Encoding & Hashing Toolbox FAQ](FAQ)** — This FAQ answers common questions about UEncoder, a browser-based encoding and hashing toolbox. All tools run 
-- **[UEncoder - Encoding & Hashing Toolbox — Glossary](Glossary)** — This glossary defines common terms used within the [Universal encoder toolbox](https://uencoder.example.com), 
-- **[UEncoder - Encoding & Hashing Toolbox — Tools & Use Cases](Tools)** — This page outlines every core utility included in the UEncoder toolset, with clear use cases and actionable gu
+*Coming soon.*
 
 ## Technical Articles
+
+### [在线编码转换工具怎么选：5 款常用方案对比与场景建议](https://github.com/niceyayale/uencoder-web/wiki/在线编码转换工具怎么选-5-款常用方案对比与场景建议)
+
+2026-11-15 | 
+
+[Read full article →](https://niceyayale.github.io/uencoder-web/blog/在线编码转换工具怎么选-5-款常用方案对比与场景建议.html)
+
+---
 
 ### [Base64, URL Encoding and Hashing: A Developer Quick Reference](https://github.com/niceyayale/uencoder-web/wiki/base64-url-encoding-and-hashing-a-developer-quick-reference)
 
